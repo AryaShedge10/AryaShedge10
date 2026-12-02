@@ -26,4 +26,5 @@ I build practical AI/ML and full-stack products, and I like turning ideas into t
 Pinned below. Each one has its own README with setup steps.
 
 ## Connect
-- 🧩 LeetCode: [Arya_Shedge](https://leetcode.com/Arya_Shedge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arya-shedge-a279682b8/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Arya_Shedge)
